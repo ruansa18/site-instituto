@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Atendimento e contato">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082F63" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FF6B1A" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B3D78"/>
+      <stop offset="1" stop-color="#FF6B1A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+
+  <!-- Headset / abstract customer support -->
+  <g opacity="0.95">
+    <circle cx="600" cy="270" r="110" fill="#082F63" opacity="0.28"/>
+    <path d="M450 565c40-130 120-210 150-230 50-30 120-30 170 0 30 18 105 90 150 230-55 70-150 120-235 120s-180-50-235-120z"
+          fill="url(#accent)" opacity="0.35"/>
+    <path d="M460 560c30-110 90-170 140-195" stroke="#082F63" stroke-width="18" stroke-linecap="round" opacity="0.35"/>
+  </g>
+
+  <!-- Soft shapes -->
+  <g opacity="0.45">
+    <circle cx="220" cy="210" r="130" fill="#0B3D78"/>
+    <circle cx="1010" cy="240" r="170" fill="#FF6B1A"/>
+  </g>
+</svg>
+
