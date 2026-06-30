@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { ArrowRight } from "lucide-react";
 import { navigation } from "@/lib/site";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
@@ -13,9 +14,10 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-brand-navy/10 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-50 pt-3 sm:pt-4">
       <Container>
-        <div className="flex h-20 items-center justify-between gap-4">
+        <div className="rounded-4xl border border-brand-navy/5 bg-white px-4 shadow-[0_18px_45px_-22px_rgba(8,47,99,0.35)] sm:px-6">
+        <div className="flex h-16 items-center justify-between gap-4 lg:h-20">
           <Link href="/" className="group min-w-0">
             <Logo priority />
           </Link>
@@ -27,7 +29,7 @@ export function Header() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`relative rounded-full px-3 py-2 text-sm font-medium transition-colors after:absolute after:left-3 after:right-3 after:bottom-1 after:h-[2px] after:bg-brand-orange after:origin-left after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 ${
+                  className={`relative rounded-full px-3 py-2 text-sm font-medium transition-colors after:absolute after:left-3 after:right-3 after:bottom-1 after:h-0.5 after:bg-brand-orange after:origin-left after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 ${
                     active
                       ? "text-brand-orange after:scale-x-100"
                       : "text-brand-navy/80 hover:text-brand-orange"
@@ -40,7 +42,12 @@ export function Header() {
           </nav>
 
           <div className="hidden lg:block">
-            <Button href="/contato">Fale conosco</Button>
+            <Button href="/contato" className="gap-2 pr-2">
+              Fale conosco
+              <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-white/20">
+                <ArrowRight className="h-4 w-4" />
+              </span>
+            </Button>
           </div>
 
           <button
@@ -69,7 +76,7 @@ export function Header() {
                     <Link
                       href={item.href}
                       onClick={() => setMenuOpen(false)}
-                      className={`relative block rounded-lg px-3 py-2 text-sm font-medium after:absolute after:left-3 after:right-3 after:bottom-1 after:h-[2px] after:bg-brand-orange after:origin-left after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 ${
+                      className={`relative block rounded-lg px-3 py-2 text-sm font-medium after:absolute after:left-3 after:right-3 after:bottom-1 after:h-0.5 after:bg-brand-orange after:origin-left after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 ${
                         active
                           ? "text-brand-orange after:scale-x-100"
                           : "text-brand-navy/80 hover:text-brand-orange"
@@ -83,6 +90,7 @@ export function Header() {
             </ul>
           </nav>
         )}
+        </div>
       </Container>
     </header>
   );

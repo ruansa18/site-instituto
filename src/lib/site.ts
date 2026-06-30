@@ -9,7 +9,7 @@ export const siteConfig = {
   contact: {
     email: "contato@reconstruir.org.br",
     phone: "(11) 4000-1234",
-    address: "Endereço a informar",
+    address: "São Paulo - SP, Brasil",
   },
   social: {
     instagram: "",

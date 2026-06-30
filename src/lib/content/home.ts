@@ -8,6 +8,11 @@ export const homeContent = {
     primaryCta: { label: "Conheça nossos serviços", href: "/servicos" },
     secondaryCta: { label: "Fale conosco", href: "/contato" },
     imageAlt: "Comunidade e desenvolvimento social",
+    highlights: [
+      { label: "Parcerias que geram impacto", icon: "users" },
+      { label: "Gestão ética e transparente", icon: "shield" },
+      { label: "Compromisso com pessoas", icon: "heart" },
+    ],
   },
   compromisso: [
     {
