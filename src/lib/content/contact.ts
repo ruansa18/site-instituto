@@ -10,8 +10,8 @@ export const contactContent = {
     {
       icon: "phone",
       title: "Telefone",
-      value: "(98) 8465-1718",
-      href: "tel:+559884651718",
+      value: "(98) 98465-1718",
+      href: "tel:+5598984651718",
     },
     {
       icon: "mail",

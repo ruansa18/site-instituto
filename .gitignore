@@ -47,8 +47,10 @@ next-env.d.ts
 
 /src/generated/prisma
 
-# Claude Code skills (não fazem parte do site)
+# Claude Code (não faz parte do site)
 /skills/
+/.claude/
 
 # Imagens brutas geradas (não usadas no site)
 /public/images/ChatGPT Image*
+/public/images/Favicon instt.png
