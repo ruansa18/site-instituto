@@ -11,7 +11,7 @@ import {
   CheckCircle2,
 } from "lucide-react";
 
-type IconName =
+export type IconName =
   | "impact"
   | "check"
   | "handshake"

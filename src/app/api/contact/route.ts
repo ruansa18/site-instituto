@@ -21,16 +21,9 @@ export async function POST(req: Request) {
     const mensagem = body.mensagem?.trim() ?? "";
     const consentimento = Boolean(body.consentimento);
 
-    if (!nome || !email || !telefone || !municipio || !assunto || !mensagem) {
+    if (!nome || !email || !assunto || !mensagem) {
       return NextResponse.json(
         { message: "Preencha todos os campos obrigatórios." },
-        { status: 400 }
-      );
-    }
-
-    if (!consentimento) {
-      return NextResponse.json(
-        { message: "Consentimento é obrigatório." },
         { status: 400 }
       );
     }
@@ -56,7 +49,7 @@ export async function POST(req: Request) {
     });
 
     return NextResponse.json({ ok: true, id: created.id }, { status: 201 });
-  } catch (err) {
+  } catch {
     return NextResponse.json(
       { message: "Não foi possível salvar a mensagem." },
       { status: 500 }

@@ -4,14 +4,14 @@ import {
 
 import { AboutHero } from "@/components/sections/about/AboutHero";
 import { AboutQuemSomos } from "@/components/sections/about/AboutQuemSomos";
-import { AboutMissaoVisaoValores } from "@/components/sections/about/AboutMissaoVisaoValores";
-import { AboutTimeline } from "@/components/sections/about/AboutTimeline";
-import { AboutCompromissos } from "@/components/sections/about/AboutCompromissos";
+import { AboutValores } from "@/components/sections/about/AboutValores";
+import { AboutCompromissoSociedade } from "@/components/sections/about/AboutCompromissoSociedade";
+import { AboutDepoimento } from "@/components/sections/about/AboutDepoimento";
 import { AboutCtaFinal } from "@/components/sections/about/AboutCtaFinal";
 
 export const metadata = createPageMetadata(
   "Sobre",
-  "Conheça a história, missão e valores do Instituto de Desenvolvimento Social Reconstruir.",
+  "Conheça a missão, a visão e os valores do Instituto de Desenvolvimento Social Reconstruir.",
 );
 
 export default function SobrePage() {
@@ -19,9 +19,9 @@ export default function SobrePage() {
     <>
       <AboutHero />
       <AboutQuemSomos />
-      <AboutMissaoVisaoValores />
-      <AboutTimeline />
-      <AboutCompromissos />
+      <AboutValores />
+      <AboutCompromissoSociedade />
+      <AboutDepoimento />
       <AboutCtaFinal />
     </>
   );

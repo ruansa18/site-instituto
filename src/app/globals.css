@@ -11,6 +11,9 @@
   --brand-navy-light: #0b3d78;
   --brand-cream: #ffffff;
   --brand-border: #e6eaf0;
+
+  /* Superfície neutra para alternar o ritmo vertical entre seções */
+  --surface-muted: #eef2f8;
 }
 
 @theme inline {
@@ -22,14 +25,15 @@
   --color-brand-navy-light: var(--brand-navy-light);
   --color-brand-cream: var(--brand-cream);
   --color-brand-border: var(--brand-border);
-  --font-sans: var(--font-open-sans);
+  --color-surface-muted: var(--surface-muted);
+  --font-sans: var(--font-plus-jakarta);
   --font-heading: var(--font-montserrat);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-open-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-plus-jakarta), Arial, Helvetica, sans-serif;
 }
 
 a {
@@ -47,4 +51,10 @@ h4,
 h5,
 h6 {
   font-family: var(--font-montserrat), Arial, Helvetica, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

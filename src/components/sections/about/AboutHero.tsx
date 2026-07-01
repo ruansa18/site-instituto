@@ -1,65 +1,63 @@
 import Image from "next/image";
-import { Button } from "@/components/ui/Button";
-import { Container } from "@/components/ui/Container";
+import Link from "next/link";
+import { Images } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { aboutContent } from "@/lib/content/about";
 
 export function AboutHero() {
-  return (
-    <section className="relative overflow-hidden bg-white">
-      <div
-        aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,107,26,0.22),transparent_55%)]"
-      />
+  const { hero } = aboutContent;
 
-      <Container className="relative py-16 md:py-24">
-        <div className="grid items-center gap-10 lg:grid-cols-2">
-          <div>
-            <Reveal>
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-brand-orange">
-                {aboutContent.hero.eyebrow}
-              </p>
-            </Reveal>
-            <Reveal delayMs={80}>
-              <h1 className="mt-4 text-4xl font-bold leading-[1.05] md:text-5xl lg:text-6xl">
-                Sobre o Instituto{" "}
-                <span className="text-brand-orange">Reconstruir</span>
-              </h1>
-            </Reveal>
-            <Reveal delayMs={120}>
-              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-brand-navy/80">
-                {aboutContent.hero.description}
-              </p>
-            </Reveal>
-            <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-              <Button href={aboutContent.hero.primaryCta.href}>
-                {aboutContent.hero.primaryCta.label}
-              </Button>
-              <Button
-                href={aboutContent.hero.secondaryCta.href}
-                variant="outline"
-                className="border-brand-navy text-brand-navy hover:bg-brand-navy hover:text-white"
-              >
-                {aboutContent.hero.secondaryCta.label}
-              </Button>
-            </div>
-          </div>
+  return (
+    <section className="relative -mt-24 overflow-hidden bg-white pt-24">
+      <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-5 py-12 sm:px-8 lg:grid-cols-2 lg:gap-14 lg:px-10 lg:py-20 xl:px-14">
+        {/* Texto */}
+        <div className="max-w-xl">
+          <Reveal>
+            <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-orange sm:text-sm">
+              {hero.eyebrow}
+            </p>
+          </Reveal>
+
+          <Reveal delayMs={80}>
+            <h1 className="mt-4 text-[2.25rem] font-bold leading-[1.08] text-brand-navy sm:text-5xl lg:text-6xl">
+              {hero.title}
+            </h1>
+          </Reveal>
+
+          <Reveal delayMs={120}>
+            <p className="mt-6 max-w-lg text-base leading-relaxed text-brand-navy/70 sm:text-lg">
+              {hero.description}
+            </p>
+          </Reveal>
 
           <Reveal delayMs={160}>
-            <div className="group relative overflow-hidden rounded-3xl border border-brand-border bg-brand-navy/5 shadow-sm">
-              <Image
-                src="/images/about-hero.svg"
-                alt="Equipe e comunidade"
-                width={920}
-                height={640}
-                className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                priority
-              />
+            <div className="mt-8">
+              <Link
+                href={hero.primaryCta.href}
+                className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-orange px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-brand-orange-dark hover:shadow-md active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2"
+              >
+                <Images className="h-4 w-4 shrink-0" aria-hidden />
+                {hero.primaryCta.label}
+              </Link>
             </div>
           </Reveal>
         </div>
-      </Container>
+
+        {/* Imagem */}
+        <Reveal delayMs={140}>
+          <div className="relative aspect-4/3 w-full overflow-hidden rounded-3xl ring-1 ring-brand-navy/10 shadow-[0_30px_60px_-30px_rgba(8,47,99,0.45)]">
+            <Image
+              src="/images/about-grupo.png"
+              alt={hero.imageAlt}
+              fill
+              priority
+              quality={100}
+              sizes="(max-width: 1024px) 100vw, 44vw"
+              className="object-cover object-center"
+            />
+          </div>
+        </Reveal>
+      </div>
     </section>
   );
 }
-
