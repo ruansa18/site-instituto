@@ -8,7 +8,7 @@ export const siteConfig = {
   locale: "pt-BR",
   contact: {
     email: "institutoreconstruir@hotmail.com",
-    phone: "(98) 8465-1718",
+    phone: "(98) 98465-1718",
     address: "São Luís - MA, Brasil",
   },
   social: {
