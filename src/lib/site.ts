@@ -7,12 +7,12 @@ export const siteConfig = {
   url: "https://reconstruir.org.br",
   locale: "pt-BR",
   contact: {
-    email: "contato@reconstruir.org.br",
-    phone: "(11) 4000-1234",
-    address: "São Paulo - SP, Brasil",
+    email: "institutoreconstruir@hotmail.com",
+    phone: "(98) 8465-1718",
+    address: "São Luís - MA, Brasil",
   },
   social: {
-    instagram: "",
+    instagram: "https://www.instagram.com/institutoreconstruir_",
     facebook: "",
     linkedin: "",
     youtube: "",

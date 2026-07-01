@@ -3,55 +3,77 @@ export const aboutContent = {
     eyebrow: "Sobre nós",
     title: "Sobre o Instituto Reconstruir",
     description:
-      "Promovemos desenvolvimento social por meio de parcerias com municípios, gestão responsável e soluções que geram impacto real na vida das pessoas.",
-    primaryCta: { label: "Conheça nossos serviços", href: "/servicos" },
-    secondaryCta: { label: "Fale conosco", href: "/contato" },
+      "Somos uma organização da sociedade civil que acredita no poder das pessoas e das comunidades para transformar realidades. Trabalhamos com ética, transparência e parceria para promover inclusão, cidadania e desenvolvimento social sustentável.",
+    primaryCta: { label: "Conheça nossos projetos", href: "/servicos" },
+    imageAlt:
+      "Equipe do Instituto Reconstruir reunida na Rua do Giz, em São Luís",
   },
-  quemSomos:
-    "O Instituto Reconstruir é uma organização da sociedade civil sem fins lucrativos, comprometida com inclusão, cidadania, desenvolvimento social e apoio a municípios. Atuamos com foco em integração de políticas públicas e na construção de oportunidades, sempre com ética, transparência e responsabilidade.",
-  missao: {
-    title: "Missão",
-    description:
-      "Promover desenvolvimento social sustentável, com soluções que fortaleçam pessoas, comunidades e a gestão pública, por meio de projetos bem planejados e executados com responsabilidade.",
-  },
-  visao: {
-    title: "Visão",
-    description:
-      "Ser referência em gestão e desenvolvimento social, ampliando o impacto das políticas públicas e contribuindo para comunidades mais fortalecidas e resilientes.",
-  },
-  valores: {
-    title: "Valores",
-    description:
-      "Ética e transparência, compromisso com resultados, respeito às pessoas e melhoria contínua na forma de atuar.",
-  },
-  historia: [
-    { ano: "2012", titulo: "Fundação", descricao: "Iniciamos nossas atividades com foco em inclusão e desenvolvimento social." },
-    { ano: "2016", titulo: "Expansão", descricao: "Ampliamos atuação e consolidamos parcerias com municípios." },
-    { ano: "2020", titulo: "Parcerias com municípios", descricao: "Fortalecemos programas e projetos junto a instituições públicas." },
-    { ano: "2024+", titulo: "Projetos sociais", descricao: "Seguimos ampliando iniciativas e fortalecendo ações com impacto na comunidade." },
-  ],
-  compromissos: [
+  intro: [
     {
-      title: "Ética e transparência",
+      eyebrow: "Quem somos",
+      icon: "quem-somos",
       description:
-        "Atuação íntegra, com clareza na comunicação e responsabilidade em todas as etapas.",
+        "O Instituto Reconstruir é uma organização sem fins lucrativos, que atua há mais de uma década em parceria com comunidades, municípios e empresas para gerar impacto social positivo e duradouro.",
     },
     {
-      title: "Foco em pessoas",
+      eyebrow: "Nossa missão",
+      icon: "missao",
       description:
-        "Acolhimento, respeito e cuidado com quem precisa de oportunidades e suporte.",
+        "Promover inclusão, cidadania e oportunidades por meio de ações e parcerias que fortaleçam pessoas e comunidades, contribuindo para uma sociedade mais justa, solidária e sustentável.",
     },
     {
-      title: "Parcerias que transformam",
+      eyebrow: "Nossa visão",
+      icon: "visao",
       description:
-        "Colaboração com municípios e instituições para construir soluções que duram.",
-    },
-    {
-      title: "Resultados com responsabilidade",
-      description:
-        "Planejamento, execução e acompanhamento para garantir evolução contínua.",
+        "Ser referência em desenvolvimento social responsável, reconhecida pela qualidade de nossas iniciativas e pelo compromisso com a transformação social e a dignidade humana.",
     },
   ],
+  valores: [
+    {
+      title: "Empatia",
+      icon: "empatia",
+      description: "Colocamos as pessoas no centro de cada decisão e ação.",
+    },
+    {
+      title: "Ética",
+      icon: "etica",
+      description: "Agimos com integridade, transparência e responsabilidade.",
+    },
+    {
+      title: "Parceria",
+      icon: "parceria",
+      description: "Acreditamos na força da colaboração para gerar resultados.",
+    },
+    {
+      title: "Respeito",
+      icon: "respeito",
+      description:
+        "Valorizamos a diversidade e promovemos relações com respeito e igualdade.",
+    },
+    {
+      title: "Responsabilidade",
+      icon: "responsabilidade",
+      description: "Compromisso com o uso consciente de recursos e impactos.",
+    },
+    {
+      title: "Excelência",
+      icon: "excelencia",
+      description: "Buscamos qualidade contínua e inovação em nossas ações.",
+    },
+  ],
+  compromissoSociedade: {
+    title: ["Nosso compromisso", "com a sociedade"],
+    description:
+      "Acreditamos que o desenvolvimento social é construído com diálogo, responsabilidade e participação. Por isso, atuamos de forma próxima às comunidades, ouvindo necessidades, somando forças e criando soluções que geram impacto real e sustentável.",
+    imageAlt:
+      "Ilustração de pessoas abraçadas e os pilares do compromisso: inclusão e cidadania, educação e oportunidades, bem-estar e qualidade de vida, sustentabilidade e impacto positivo.",
+  },
+  depoimento: {
+    quote:
+      "No Instituto Reconstruir, acreditamos que transformar vidas é construir oportunidades com responsabilidade, escuta e ação coletiva. Seguiremos firmes no propósito de gerar impacto positivo, com ética, empatia e parceria.",
+    author: "Marcio Ferreira",
+    role: "Presidente do Instituto Reconstruir",
+  },
   ctaFinal: {
     title: "Vamos transformar sua cidade juntos?",
     subtitle:

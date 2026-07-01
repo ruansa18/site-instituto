@@ -19,11 +19,9 @@ const footerNavColumns = [
   [
     { label: "Início", href: "/" },
     { label: "Sobre nós", href: "/sobre" },
-    { label: "Serviços", href: "/servicos" },
   ],
   [
-    { label: "Projetos", href: "#" },
-    { label: "Transparência", href: "#" },
+    { label: "Serviços", href: "/servicos" },
     { label: "Contato", href: "/contato" },
   ],
 ];
@@ -61,14 +59,14 @@ export function Footer() {
           {/* Navegação */}
           <div className="lg:col-span-3">
             <FooterHeading>Navegação</FooterHeading>
-            <div className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2">
+            <div className="mt-4 grid grid-cols-2 gap-x-6">
               {footerNavColumns.map((column, index) => (
-                <ul key={index} className="space-y-2">
+                <ul key={index}>
                   {column.map((item) => (
                     <li key={item.label}>
                       <Link
                         href={item.href}
-                        className="text-sm text-foreground transition-colors hover:text-brand-orange"
+                        className="inline-flex min-h-11 items-center text-sm text-foreground transition-colors hover:text-brand-orange"
                       >
                         {item.label}
                       </Link>
@@ -117,6 +115,8 @@ export function Footer() {
                   key={label}
                   href={href || "#"}
                   aria-label={label}
+                  target={href ? "_blank" : undefined}
+                  rel={href ? "noopener noreferrer" : undefined}
                   className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-navy/5 text-brand-navy transition-all hover:bg-brand-orange hover:text-white"
                 >
                   <Icon className="h-4 w-4" />

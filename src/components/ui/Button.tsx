@@ -6,6 +6,8 @@ type ButtonProps = {
   children: ReactNode;
   variant?: "primary" | "secondary" | "outline";
   className?: string;
+  onClick?: () => void;
+  tabIndex?: number;
 };
 
 const variants = {
@@ -22,10 +24,14 @@ export function Button({
   children,
   variant = "primary",
   className = "",
+  onClick,
+  tabIndex,
 }: ButtonProps) {
   return (
     <Link
       href={href}
+      onClick={onClick}
+      tabIndex={tabIndex}
       className={`inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${variants[variant]} ${className}`}
     >
       {children}

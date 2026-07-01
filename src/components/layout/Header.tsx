@@ -52,7 +52,7 @@ export function Header() {
 
           <button
             type="button"
-            className="inline-flex items-center justify-center rounded-lg p-2 text-brand-navy lg:hidden"
+            className="-mr-1.5 inline-flex h-11 w-11 items-center justify-center rounded-lg text-brand-navy lg:hidden"
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
             aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
@@ -62,34 +62,58 @@ export function Header() {
           </button>
         </div>
 
-        {menuOpen && (
-          <nav
-            id="mobile-menu"
-            className="border-t border-brand-navy/10 py-4 lg:hidden"
-            aria-label="Principal mobile"
-          >
-            <ul className="flex flex-col gap-1">
-              {navigation.map((item) => {
-                const active = pathname === item.href;
-                return (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      onClick={() => setMenuOpen(false)}
-                      className={`relative block rounded-lg px-3 py-2 text-sm font-medium after:absolute after:left-3 after:right-3 after:bottom-1 after:h-0.5 after:bg-brand-orange after:origin-left after:scale-x-0 after:transition-transform after:duration-300 hover:after:scale-x-100 ${
-                        active
-                          ? "text-brand-orange after:scale-x-100"
-                          : "text-brand-navy/80 hover:text-brand-orange"
-                      }`}
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          </nav>
-        )}
+        {/* Menu mobile — abre/fecha suave via grid-rows */}
+        <div
+          className={`grid overflow-hidden transition-all duration-300 ease-out lg:hidden ${
+            menuOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+          }`}
+        >
+          <div className="min-h-0 overflow-hidden">
+            <nav
+              id="mobile-menu"
+              className="border-t border-brand-navy/10 py-3"
+              aria-label="Principal mobile"
+              aria-hidden={!menuOpen}
+            >
+              <ul className="flex flex-col">
+                {navigation.map((item) => {
+                  const active = pathname === item.href;
+                  return (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        onClick={() => setMenuOpen(false)}
+                        tabIndex={menuOpen ? undefined : -1}
+                        aria-current={active ? "page" : undefined}
+                        className={`flex min-h-12 items-center rounded-lg px-3 text-base font-medium transition-colors ${
+                          active
+                            ? "text-brand-orange"
+                            : "text-brand-navy/80 hover:text-brand-orange"
+                        }`}
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+
+              <div className="mt-2 px-3 pb-1">
+                <Button
+                  href="/contato"
+                  className="w-full gap-2 pr-2"
+                  tabIndex={menuOpen ? undefined : -1}
+                  onClick={() => setMenuOpen(false)}
+                >
+                  Fale conosco
+                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-white/20">
+                    <ArrowRight className="h-4 w-4" />
+                  </span>
+                </Button>
+              </div>
+            </nav>
+          </div>
+        </div>
         </div>
       </Container>
     </header>

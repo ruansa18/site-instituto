@@ -1,48 +1,50 @@
 export const contactContent = {
   hero: {
-    title: "Fale com o Instituto Reconstruir",
-    subtitle:
-      "Estamos prontos para ouvir você. Entre em contato para conhecer nossas soluções, tirar dúvidas ou construir parcerias que geram impacto real em municípios e comunidades.",
     eyebrow: "Contato",
+    titleTop: "Vamos",
+    titleBottom: "conversar?",
+    description:
+      "Estamos aqui para ouvir você. Fale com nossa equipe e descubra como podemos construir juntos soluções que geram impacto real em pessoas e comunidades.",
   },
-  cards: [
-    { title: "Telefone", value: "(11) 4000-1234", href: "tel:+551140001234" },
+  info: [
     {
+      icon: "phone",
+      title: "Telefone",
+      value: "(98) 8465-1718",
+      href: "tel:+559884651718",
+    },
+    {
+      icon: "mail",
       title: "E-mail",
-      value: "contato@reconstruir.org.br",
-      href: "mailto:contato@reconstruir.org.br",
+      value: "institutoreconstruir@hotmail.com",
+      href: "mailto:institutoreconstruir@hotmail.com",
     },
-    { title: "Endereço", value: "Endereço a informar", href: "#" },
-    { title: "Horário de atendimento", value: "Segunda a sexta, das 8h às 18h", href: "#" },
+    {
+      icon: "map",
+      title: "Endereço",
+      value: "Centro Comercial Fecomércio — São Luís/MA",
+      href: "https://maps.app.goo.gl/U8Xs6A99tYQGAH1t8",
+    },
+    {
+      icon: "clock",
+      title: "Atendimento",
+      value: "Segunda a sexta, das 8h às 17h",
+      href: "",
+    },
   ],
+  mapEmbed:
+    "https://www.google.com/maps?q=-2.4895292,-44.2497166&z=16&hl=pt-BR&output=embed",
+  mapAlt: "Mapa da localização do Instituto Reconstruir — São Luís/MA",
   form: {
-    title: "Envie sua mensagem",
-    fields: {
-      nome: "Nome completo",
-      email: "E-mail",
-      telefone: "Telefone",
-      municipio: "Município / Instituição",
-      assunto: "Assunto",
-      mensagem: "Mensagem",
-      consentimento: "Aceito o tratamento dos meus dados para retorno do contato.",
-    },
+    title: "Fale rápido com a gente",
     assuntos: [
       "Terceirização de serviços",
-      "Gestão de programas sociais",
+      "Gestão de programas",
       "Execução de projetos",
       "Apoio técnico especializado",
       "Outros",
     ],
     submit: "Enviar mensagem",
-  },
-  outrosCanais: {
-    whatsapp: "WhatsApp",
-    redes: "Redes sociais",
-  },
-  ctaFinal: {
-    title: "Vamos transformar sua cidade juntos?",
-    subtitle:
-      "Fale com nossa equipe e descubra como podemos apoiar seu município com soluções eficazes e personalizadas.",
   },
 } as const;
 

@@ -1,12 +1,11 @@
-import { InstitutionalCtaFinal } from "@/components/sections/shared/InstitutionalCtaFinal";
+import { CtaFinal } from "@/components/sections/shared/CtaFinal";
 import { aboutContent } from "@/lib/content/about";
 
 export function AboutCtaFinal() {
   return (
-    <InstitutionalCtaFinal
+    <CtaFinal
       title={aboutContent.ctaFinal.title}
       subtitle={aboutContent.ctaFinal.subtitle}
     />
   );
 }
-

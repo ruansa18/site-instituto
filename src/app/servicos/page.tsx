@@ -2,9 +2,9 @@ import { createPageMetadata } from "@/components/ui/PlaceholderPage";
 
 import { ServicesHero } from "@/components/sections/services/ServicesHero";
 import { ServicesNossosServicos } from "@/components/sections/services/ServicesNossosServicos";
-import { ServicesAreasAtendidas } from "@/components/sections/services/ServicesAreasAtendidas";
+import { ServicesTerceirizacao } from "@/components/sections/services/ServicesTerceirizacao";
 import { ServicesComoAtuamos } from "@/components/sections/services/ServicesComoAtuamos";
-import { ServicesDiferenciais } from "@/components/sections/services/ServicesDiferenciais";
+import { ServicesAreasAtendidas } from "@/components/sections/services/ServicesAreasAtendidas";
 import { ServicesCtaFinal } from "@/components/sections/services/ServicesCtaFinal";
 
 export const metadata = createPageMetadata(
@@ -17,9 +17,9 @@ export default function ServicosPage() {
     <>
       <ServicesHero />
       <ServicesNossosServicos />
-      <ServicesAreasAtendidas />
+      <ServicesTerceirizacao />
       <ServicesComoAtuamos />
-      <ServicesDiferenciais />
+      <ServicesAreasAtendidas />
       <ServicesCtaFinal />
     </>
   );

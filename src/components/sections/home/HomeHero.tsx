@@ -102,14 +102,14 @@ export function HomeHero() {
             <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
               <Link
                 href={hero.primaryCta.href}
-                className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-orange px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-brand-orange-dark hover:shadow-md"
+                className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-brand-orange px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:-translate-y-0.5 hover:bg-brand-orange-dark hover:shadow-md active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2"
               >
                 <HandHeart className="h-4 w-4 shrink-0" aria-hidden />
                 {hero.primaryCta.label}
               </Link>
               <Link
                 href={hero.secondaryCta.href}
-                className="inline-flex items-center justify-center gap-2.5 rounded-xl border-2 border-brand-navy bg-white px-6 py-3.5 text-sm font-semibold text-brand-navy transition-all hover:bg-brand-navy hover:text-white"
+                className="inline-flex items-center justify-center gap-2.5 rounded-xl border-2 border-brand-navy bg-white px-6 py-3.5 text-sm font-semibold text-brand-navy transition-all hover:-translate-y-0.5 hover:bg-brand-navy hover:text-white active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy focus-visible:ring-offset-2"
               >
                 <MessageCircle className="h-4 w-4 shrink-0" aria-hidden />
                 {hero.secondaryCta.label}
